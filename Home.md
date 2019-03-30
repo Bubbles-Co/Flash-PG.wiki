@@ -1,5 +1,5 @@
 
-![Schema version 1]
+Schema version 1
 
 https://s3.us-east-2.amazonaws.com/flash-public-assets/Flash-UML.pdf
 
